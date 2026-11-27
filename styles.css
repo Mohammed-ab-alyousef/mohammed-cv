@@ -6,3 +6,14 @@
 
 /* Bilingual navigation and Arabic layout */
 .header{gap:24px}.header nav{margin-inline-start:auto}.header-actions{display:flex;align-items:center;gap:10px}.language-toggle{background:#fff;border:1px solid var(--line);border-radius:8px;min-height:42px;padding:7px 14px;color:var(--ink);font-size:.925rem;font-weight:600;white-space:nowrap}.language-toggle:hover{border-color:var(--blue);color:var(--blue)}.credential-original{font-size:.8rem;color:var(--muted);line-height:1.55;margin-bottom:10px}.credential-original[hidden]{display:none}[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{font-family:Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.5}[dir="rtl"] .hero h1{letter-spacing:0;line-height:1.35}[dir="rtl"] .eyebrow,[dir="rtl"] .project-category,[dir="rtl"] .portrait-caption span{letter-spacing:0}[dir="rtl"] .intro{letter-spacing:0;line-height:1.9}[dir="rtl"] .facts>div{border-left:0;border-right:1px solid var(--line)}[dir="rtl"] .facts>div:first-child{border-right:0;padding-right:0;padding-left:26px}[dir="rtl"] .project-status{margin-left:0}[dir="rtl"] .wordmark,[dir="rtl"] .project-icon,[dir="rtl"] .skill-symbol,[dir="rtl"] .issuer-mark{direction:ltr}[dir="rtl"] .footer .wordmark{letter-spacing:-2px}[dir="rtl"] .section-heading>p,[dir="rtl"] .project-copy>p:last-child{line-height:1.9}@media(max-width:1000px){.header{gap:15px}nav{gap:18px}.language-toggle{padding-inline:10px}}@media(max-width:720px){.header nav{margin:0}.header-actions{margin-inline-start:auto}[dir="rtl"] .facts>div:nth-child(odd){border:0;padding-right:0!important;padding-left:12px!important}[dir="rtl"] .facts>div:nth-child(even){border-left:0;border-right:1px solid var(--line);padding-right:20px!important;padding-left:12px!important}[dir="rtl"] .project-status{margin-right:72px;margin-left:0}[dir="rtl"] .hero h1{font-size:3.2rem}}@media print{.header-actions{display:none!important}[dir="rtl"] .hero h1 span{margin-left:0;margin-right:8px}[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{line-height:1.5}}
+
+/* Arabic mobile spacing: English layout is unchanged. */
+@media screen and (max-width:720px){
+html[dir="rtl"] h2{line-height:1.95;word-spacing:.12em;padding-block:.1em;overflow:visible}
+html[dir="rtl"] #about h2 .arabic-last-line{display:block}
+html[dir="rtl"] .eyebrow{font-size:.875rem;line-height:2;letter-spacing:0;word-spacing:.08em;white-space:normal;overflow:visible;padding-block:.2em;min-height:2.4em}
+html[dir="rtl"] #projects .section-heading .eyebrow{margin-bottom:22px}
+html[dir="rtl"] #credentials h2{font-size:clamp(1.75rem,8vw,2rem);line-height:2;word-spacing:.16em}
+html[dir="rtl"] .project-copy>p:last-child{line-height:2.15;word-spacing:.05em}
+html[dir="rtl"] .project-repository-name{display:block;font-family:Arial,sans-serif;font-size:.875rem;line-height:1.8;overflow-wrap:anywhere;word-spacing:normal;text-align:right}
+}
