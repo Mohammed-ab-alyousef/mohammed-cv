@@ -17,3 +17,7 @@ html[dir="rtl"] #credentials h2{font-size:clamp(1.75rem,8vw,2rem);line-height:2;
 html[dir="rtl"] .project-copy>p:last-child{line-height:2.15;word-spacing:.05em}
 html[dir="rtl"] .project-repository-name{display:block;font-family:Arial,sans-serif;font-size:.875rem;line-height:1.8;overflow-wrap:anywhere;word-spacing:normal;text-align:right}
 }
+
+/* Keep the Arabic about heading on one line, including narrow phones. */
+html[dir="rtl"] #about h2{white-space:nowrap;word-spacing:normal;line-height:1.8}
+@media screen and (max-width:720px){html[dir="rtl"] #about h2{font-size:clamp(.85rem,5.5vw,2rem);letter-spacing:0;word-spacing:0;line-height:1.8}}
