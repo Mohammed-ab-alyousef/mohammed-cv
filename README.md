@@ -27,6 +27,6 @@ Open `index.html`, or serve this directory using any static HTTP server. No inst
 - Edit profile and project text in `index.html`.
 - Edit the `credentials` array in `script.js` when credentials change. Badge cards do not automatically sync from Credly; the Credly profile link always opens the current wallet.
 - Project completion percentages are intentionally omitted until confirmed by the owner.
-- The initials artwork is a temporary identity treatment until a personal photo is supplied.
+- The home page includes the owner-provided portrait image.
 
 Google Fonts are optional: the page falls back to local sans-serif fonts if unavailable. There is no analytics, form backend, or collection of visitor information.
