@@ -28,10 +28,10 @@
     ['#projects .eyebrow',['مشاريعي الحالية']],
     ['#projects h2',['أفكار تتحوّل إلى مشاريع.']],
     ['#projects .section-heading > p',['لمحة مختصرة عمّا أعمل عليه.']],
-    ['.project-category',['الذكاء الاصطناعي','تعلّم الآلة']],
-    ['.project-copy h3',['منصة ذكاء اصطناعي','مشروع تعلّم الآلة']],
-    ['.project-copy > p:last-child',['مشروع منصة ذكاء اصطناعي أعمل على تطويرها.','<bdi lang="en" dir="ltr" class="project-repository-name">phishing-website-classification</bdi>']],
-    ['.project-status',['قيد التطوير','قيد التطوير']],
+    ['.project-category',['الذكاء الاصطناعي','تعلّم الآلة','تطبيق مكتبي']],
+    ['.project-copy h3',['منصة ذكاء اصطناعي','مشروع تعلّم الآلة','PulsePC']],
+    ['.project-copy > p:last-child',['مشروع منصة ذكاء اصطناعي أعمل على تطويرها.','<bdi lang="en" dir="ltr" class="project-repository-name">phishing-website-classification</bdi>','برنامج لمراقبة أداء الكمبيوتر على Windows، يعرض قراءات المعالج وكرت الشاشة مباشرة، مع عرض شفاف وتسجيل الجلسات. <a class="text-link" href="https://github.com/Mohammed-ab-alyousef/PulsePC" target="_blank" rel="noopener noreferrer">عرض المشروع على GitHub</a>']],
+    ['.project-status',['قيد التطوير','قيد التطوير','نسخة تجريبية تعمل']],
     ['#credentials .eyebrow',['تعلّم موثّق']],
     ['#credentials h2',['شهادات تعكس رحلتي.']],
     ['#credentials .section-heading > p',['١١ شارة رقمية من Cisco وIBM SkillsBuild وRed Hat، مع رابط للتحقق من كل شهادة.']],
@@ -90,3 +90,4 @@
   try {language = localStorage.getItem('cv-language') === 'ar' ? 'ar' : 'en';}catch { /* Default to English. */ }
   applyLanguage(language,false);
 })();
+
